@@ -1,10 +1,59 @@
 {
- "updated": "2026-12-02T06:03:35.186Z",
+ "updated": "2026-12-05T01:03:33.555Z",
  "source": "The GDELT Project",
- "ai": "gemini-failed",
+ "ai": "gemini",
  "countries": {
   "jp": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "Kioxia files draft registration to list shares in US",
+     "url": "https://www.dealstreetasia.com/stories/kioxia-draft-registration-us-503162",
+     "domain": "dealstreetasia.com",
+     "seen": "20261205T004500Z",
+     "ko": "키옥시아, 미국 증시 상장 추진",
+     "sum": "일본 반도체 기업 키옥시아가 미국 증권거래위원회에 주식 상장을 위한 예비 등록 서류를 제출했다."
+    },
+    {
+     "title": "Japan plans homegrown atomic-clock network for economic security",
+     "url": "https://asia.nikkei.com/business/technology/japan-plans-homegrown-atomic-clock-network-for-economic-security",
+     "domain": "nikkei.com",
+     "seen": "20261204T233000Z",
+     "ko": "일본, 경제 안보 위해 자체 원자시계 네트워크 구축 추진",
+     "sum": "일본 정부가 경제 안보를 강화하기 위해 독자적인 원자시계 네트워크망 구축을 계획하고 있다."
+    },
+    {
+     "title": "EVs top 5% of Japan's new-car sales for 1st time as subsidies near end",
+     "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/evs-top-5-of-japan-s-new-car-sales-for-1st-time-as-subsidies-near-end",
+     "domain": "nikkei.com",
+     "seen": "20261204T233000Z",
+     "ko": "일본 신차 판매 중 전기차 비중 처음으로 5% 돌파",
+     "sum": "보조금 종료 시점이 다가오면서 일본의 신차 판매량 가운데 전기차 비율이 처음으로 5%를 넘어섰다."
+    },
+    {
+     "title": "Osaka Expo failed to save records on building cost hikes: audit",
+     "url": "https://asia.nikkei.com/economy/osaka-expo-failed-to-save-records-on-building-cost-hikes-audit",
+     "domain": "nikkei.com",
+     "seen": "20261204T233000Z",
+     "ko": "오사카 엑스포, 공사비 인상 관련 기록 부실 관리 드러나",
+     "sum": "회계감사 결과 오사카 엑스포 주최 측이 건설 비용 증액에 관한 기록을 제대로 보존하지 못한 것으로 나타났다."
+    },
+    {
+     "title": "L.L.Bean Will Close All 15 Japan Stores. One Former Rival Is Back in the Neighborhood.",
+     "url": "https://finchannel.com/l-l-bean-to-close-all-15-japan-stores-as-rivals-take-different-paths/144222/american-business-trends/2026/12/",
+     "domain": "finchannel.com",
+     "seen": "20261204T233000Z",
+     "ko": "엘엘빈, 일본 내 15개 매장 전면 철수 결정",
+     "sum": "아웃도어 브랜드 엘엘빈(L.L.Bean)이 일본에 있는 15개 매장을 모두 폐쇄하기로 했다."
+    },
+    {
+     "title": "Japan Proposes New CCS Project Support Framework",
+     "url": "https://natlawreview.com/article/proposed-jogmec-act-amendment-would-establish-new-support-framework-ccs-projects",
+     "domain": "natlawreview.com",
+     "seen": "20261204T231500Z",
+     "ko": "일본 정부, 탄소 포집 저장 프로젝트 지원 체계 제안",
+     "sum": "일본 정부가 이산화탄소 포집 및 저장(CCS) 사업을 지원하기 위한 새로운 프레임워크를 제안했다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/080103_hakkai_fuji.jpg/960px-080103_hakkai_fuji.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -14,7 +63,40 @@
    }
   },
   "cn": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/05/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports",
+     "domain": "thestar.com.my",
+     "seen": "20261205T010000Z",
+     "ko": "앤스로픽과 오픈AI, 중국 정부 연계 해커 공격에 취약",
+     "sum": "앤스로픽과 오픈AI의 인공지능 시스템이 중국 정부와 연계된 해커들의 공격에 취약하다는 보도가 나왔다."
+    },
+    {
+     "title": "Chinese AI firms StepFun, Infinigence halt IPO plans after Shanghai party chief's downfall",
+     "url": "https://www.dealstreetasia.com/stories/chinese-ai-firms-halt-ipo-plans-503168",
+     "domain": "dealstreetasia.com",
+     "seen": "20261205T004500Z",
+     "ko": "상하이 당서기 낙마 후 중국 AI 스타트업 상장 계획 중단",
+     "sum": "상하이시 당서기의 낙마 여파로 중국 인공지능 기업 스텝펀과 인피니전스가 상장 계획을 중단했다."
+    },
+    {
+     "title": "NNPC, Chinese firm sign refinery revival pact",
+     "url": "https://punchng.com/nnpc-chinese-firm-sign-refinery-revival-pact/",
+     "domain": "punchng.com",
+     "seen": "20261205T004500Z",
+     "ko": "나이지리아 국영석유공사, 중국 기업과 정유소 재가동 협약 체결",
+     "sum": "나이지리아 국영석유공사가 정유소 현대화 및 가동 재개를 위해 중국 기업과 협약을 맺었다."
+    },
+    {
+     "title": "China-linked hackers likely breached US agencies like FBI and CIA, using AI: Report",
+     "url": "https://aninews.in/news/world/us/china-linked-hackers-likely-breached-us-agencies-like-fbi-and-cia-using-ai-report20261205050059/",
+     "domain": "aninews.in",
+     "seen": "20261205T003000Z",
+     "ko": "중국 연계 해커, AI 활용해 미국 FBI 등 정부기관 침투 의혹",
+     "sum": "중국과 연계된 해커 조직이 인공지능을 이용해 미국 FBI와 CIA 등 주요 정보기관을 해킹했을 가능성이 제기됐다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Hall_of_Supreme_Harmony_%2820241127120000%29.jpg/960px-Hall_of_Supreme_Harmony_%2820241127120000%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -24,7 +106,72 @@
    }
   },
   "tw": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "TSMC Reportedly Slashes Advanced 1-nanometer Chip Development Timeline From 28 Months To 22 Months By Reworking How It Develops Advanced Processes",
+     "url": "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes/",
+     "domain": "wccftech.com",
+     "seen": "20261204T231500Z",
+     "ko": "TSMC, 공정 방식 개편해 1나노 칩 개발 기간 22개월로 단축",
+     "sum": "TSMC가 첨단 공정 개발 방식을 개편해 1나노 반도체 개발 기간을 28개월에서 22개월로 줄였다."
+    },
+    {
+     "title": "TSMC continues site search after Longtan expansion approved",
+     "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/05/2003868895",
+     "domain": "taipeitimes.com",
+     "seen": "20261204T210000Z",
+     "ko": "TSMC, 룽탄 확장안 승인 후 신규 공장 부지 물색 지속",
+     "sum": "TSMC가 룽탄 과학단지 확장 계획 승인 이후에도 새로운 반도체 공장 부지 탐색을 이어가고 있다."
+    },
+    {
+     "title": "Prosecutors appeal 'lenient' sentences for Polam Kopitiam case defendants",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868928",
+     "domain": "taipeitimes.com",
+     "seen": "20261204T210000Z",
+     "ko": "대만 검찰, 바오린차스 식중독 사망 피고인들 감형 판결에 항소",
+     "sum": "대만 검찰이 바오린차스 식중독 사망 사건 피고인들에게 내려진 가벼운 형량에 불복해 항소했다."
+    },
+    {
+     "title": "Pharmacists warn of drug shortages amid NHI price cuts",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868931",
+     "domain": "taipeitimes.com",
+     "seen": "20261204T210000Z",
+     "ko": "대만 약사들, 건강보험 약가 인하로 인한 의약품 품귀 경고",
+     "sum": "대만 약사회가 건강보험 약가 인하 조치로 인해 필수 의약품 공급 부족 사태가 올 수 있다고 경고했다."
+    },
+    {
+     "title": "Premier turns down KMT's NT$20,000 payout bill",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/05/2003868908",
+     "domain": "taipeitimes.com",
+     "seen": "20261204T204500Z",
+     "ko": "대만 행정원장, 야당의 전 국민 현금 지급 법안 거부",
+     "sum": "대만 행정원장이 국민당이 발의한 2만 대만달러 전 국민 현금 지급 법안에 대해 거부 입장을 밝혔다."
+    },
+    {
+     "title": "Upgraded 'Kang Ding' to return to service soon",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868920",
+     "domain": "taipeitimes.com",
+     "seen": "20261204T204500Z",
+     "ko": "대만 해군 성능 개량 캉딩급 호위함 복귀 임박",
+     "sum": "성능 개량 작업을 마친 대만 해군의 캉딩급 호위함이 곧 실전 배치로 복귀할 예정이다."
+    },
+    {
+     "title": "Taiwan reports its first case of PJ.2.1 COVID-19",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868925",
+     "domain": "taipeitimes.com",
+     "seen": "20261204T204500Z",
+     "ko": "대만, 코로나19 변이 PJ.2.1 첫 확진자 발생",
+     "sum": "대만 방역 당국이 코로나19 변이 바이러스인 PJ.2.1의 첫 감염 사례를 공식 확인했다."
+    },
+    {
+     "title": "Officials outline objectives of 2027 Han Kuang drills",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868921",
+     "domain": "taipeitimes.com",
+     "seen": "20261204T204500Z",
+     "ko": "대만 군 당국, 2027년 한광 훈련 목표 제시",
+     "sum": "대만 국방 당국자들이 2027년 실시될 연례 합동 군사훈련인 한광 훈련의 주요 목표를 공개했다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Taipei_Skyline_2022.06.29.jpg/960px-Taipei_Skyline_2022.06.29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -34,7 +181,16 @@
    }
   },
   "mm": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "Young people build cultural bridges as Chinese cuisine, Myanmar's thanakha earn UNESCO recognition",
+     "url": "http://www.shanghaisun.com/news/279483611/young-people-build-cultural-bridges-as-chinese-cuisine-myanmar-thanakha-earn-unesco-recognition",
+     "domain": "shanghaisun.com",
+     "seen": "20261204T211500Z",
+     "ko": "미얀마 전통 천연 화장품 타나카, 유네스코 인류무형문화유산 등재",
+     "sum": "미얀마의 전통 천연 화장품인 타나카가 유네스코 무형문화유산으로 등재되었다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Shwedagon_Pagoda_2017.jpg/960px-Shwedagon_Pagoda_2017.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -44,7 +200,40 @@
    }
   },
   "my": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "Over 28,000 business licences revoked over rule breaches",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/05/over-28000-business-licences-revoked-over-rule-breaches",
+     "domain": "thestar.com.my",
+     "seen": "20261205T010000Z",
+     "ko": "말레이시아, 규정 위반 사업장 2만 8천 곳 영업 허가 취소",
+     "sum": "말레이시아 당국이 관련 규정을 위반한 2만 8천 개 이상의 사업체 영업 허가를 취소했다."
+    },
+    {
+     "title": "'New loan interest rules to bring greater transparency'",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/05/new-loan-interest-rules-to-bring-greater-transparency",
+     "domain": "thestar.com.my",
+     "seen": "20261205T010000Z",
+     "ko": "말레이시아, 대출 금리 규정 개편으로 투명성 제고 기대",
+     "sum": "말레이시아에 도입되는 새로운 대출 금리 규정이 금융 시장의 투명성을 크게 높일 것으로 기대된다."
+    },
+    {
+     "title": "Pressure mounts over Bandar Madani project",
+     "url": "https://www.thestar.com.my/metro/metro-news/2026/12/05/pressure-mounts-over-bandar-madani-project",
+     "domain": "thestar.com.my",
+     "seen": "20261205T010000Z",
+     "ko": "말레이시아 반다르 마다니 개발 프로젝트 논란 확산",
+     "sum": "말레이시아의 대규모 도시 개발 계획인 반다르 마다니 프로젝트를 둘러싸고 비판과 압박이 커지고 있다."
+    },
+    {
+     "title": "AirAsia to impose carbon surcharge on int'l flights",
+     "url": "http://www.thailandnews.net/news/279483811/airasia-to-impose-carbon-surcharge-on-intl-flights",
+     "domain": "thailandnews.net",
+     "seen": "20261204T200000Z",
+     "ko": "에어아시아, 국제선 항공편에 탄소 할증료 부과 결정",
+     "sum": "말레이시아 저비용 항공사 에어아시아가 국제선 노선 승객을 대상으로 탄소 할증료를 부과하기로 했다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Bukit_Bintang_Junction_in_2023.jpg/960px-Bukit_Bintang_Junction_in_2023.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -54,7 +243,40 @@
    }
   },
   "id": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "Indonesian riots linked to Papua independence kill 64, displace thousands",
+     "url": "https://www.nzherald.co.nz/world/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands/SNRBB3LOHVFDVEXGZWWXLCNIHU/",
+     "domain": "nzherald.co.nz",
+     "seen": "20261205T003000Z",
+     "ko": "인도네시아 파푸아 독립 시위 충돌로 64명 사망",
+     "sum": "인도네시아 파푸아 지역에서 독립을 요구하는 유혈 소요 사태가 일어나 64명이 숨지고 수천 명이 피난했다."
+    },
+    {
+     "title": "Indonesia Advocates for Consumer Protection in AI at OECD Forum – Indonesia Tribune",
+     "url": "https://indonesiatribune.com/indonesia-advocates-for-consumer-protection-in-ai-at-oecd-forum/",
+     "domain": "indonesiatribune.com",
+     "seen": "20261204T233000Z",
+     "ko": "인도네시아, OECD 포럼서 인공지능 소비자 보호 촉구",
+     "sum": "인도네시아 정부가 OECD 포럼에 참석해 인공지능 기술 환경에서 소비자를 보호할 장치가 필요하다고 강조했다."
+    },
+    {
+     "title": "Indonesia raises $46.5M from national ID and biometric checks",
+     "url": "https://www.biometricupdate.com/202612/indonesia-raises-46-5m-from-national-id-and-biometric-checks",
+     "domain": "biometricupdate.com",
+     "seen": "20261204T211500Z",
+     "ko": "인도네시아, 신분증 및 생체 인식 확인 사업으로 4650만 달러 확보",
+     "sum": "인도네시아가 국가 신분증과 생체 인식 인증 서비스를 통해 4650만 달러의 수익을 거뒀다."
+    },
+    {
+     "title": "Singapore unlikely to import electricity from Indonesia with 'substantial premium': METI",
+     "url": "https://www.asiaone.com/singapore/electricity-import-indonesia-unlikely-meti",
+     "domain": "asiaone.com",
+     "seen": "20261204T191500Z",
+     "ko": "싱가포르, 비싼 웃돈 탓에 인도네시아산 전력 수입 가능성 낮아져",
+     "sum": "상당한 수준의 프리미엄 비용 문제로 인해 싱가포르가 인도네시아로부터 전력을 수입할 가능성이 희박해졌다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Borobudur-Nothwest-view.jpg/960px-Borobudur-Nothwest-view.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -64,7 +286,40 @@
    }
   },
   "fr": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "Child dies after small boat incident in English Channel",
+     "url": "https://www.independent.co.uk/news/uk/home-news/child-death-migrants-english-channel-b3097013.html",
+     "domain": "independent.co.uk",
+     "seen": "20261204T233000Z",
+     "ko": "영불해협 난민 소형 보트 사고로 어린이 1명 숨져",
+     "sum": "영불해협을 건너던 소형 보트에서 사고가 발생해 어린이가 사망했다."
+    },
+    {
+     "title": "France Deports Swedish Academic Andreas Malm: Multi-Source Coverage — One News Page",
+     "url": "https://www.onenewspage.com/story/andreas-malm-france-deportation-35e14464/",
+     "domain": "onenewspage.com",
+     "seen": "20261204T223000Z",
+     "ko": "프랑스 당국, 스웨덴 학자 안드레아스 말름 추방",
+     "sum": "프랑스 정부가 스웨덴 학자 안드레아스 말름을 국외로 추방했다."
+    },
+    {
+     "title": "Tunisia pollution dispute could bring French company to court",
+     "url": "https://www.africanews.com/2026/12/04/tunisia-pollution-dispute-could-bring-french-company-to-court/",
+     "domain": "africanews.com",
+     "seen": "20261204T220000Z",
+     "ko": "튀니지 환경오염 분쟁으로 프랑스 기업 법정 설 위기",
+     "sum": "튀니지의 환경오염 분쟁과 관련해 프랑스 기업이 재판을 받을 처지에 놓였다."
+    },
+    {
+     "title": "An empty bulk carrier ended up high on a Landes beach before dawn with more than 100 tons of diesel aboard, and four days later a tug hauled it back to sea with no pollution found",
+     "url": "https://www.ecoportal.net/en/empty-bulk-carrier-ended-high-landes/48546/",
+     "domain": "ecoportal.net",
+     "seen": "20261204T214500Z",
+     "ko": "프랑스 랑드 해변 좌초 벌크선, 오염 없이 무사 예인",
+     "sum": "프랑스 해변에 좌초했던 대형 벌크선이 기름 유출 피해 없이 바다로 예인되었다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/960px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -74,7 +329,72 @@
    }
   },
   "de": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "Germany Eyes Dramatic Reversal of Merkel's Open-Door Migration Policy Amid Crime and Security Concerns",
+     "url": "https://www.amren.com/news/2026/12/germany-eyes-dramatic-reversal-of-merkels-open-door-migration-policy-amid-crime-and-security-concerns/",
+     "domain": "amren.com",
+     "seen": "20261205T003000Z",
+     "ko": "독일, 치안 우려에 메르켈식 난민 정책 대전환 검토",
+     "sum": "독일이 범죄와 안보 우려 속에서 과거 메르켈 정권의 개방형 이민 정책을 대폭 수정하는 방안을 검토 중이다."
+    },
+    {
+     "title": "Germany strengthens its counter-drone strategy",
+     "url": "https://en.apa.az/europe/germany-strengthens-its-counter-drone-strategy-540369",
+     "domain": "en.apa.az",
+     "seen": "20261205T003000Z",
+     "ko": "독일, 드론 위협 대응 전략 대폭 강화",
+     "sum": "독일 정부가 드론 공격 및 침투에 대응하기 위한 자체 전략을 강화하고 있다."
+    },
+    {
+     "title": "Greece receives more than 8,000 archaeological finds from Germany",
+     "url": "http://www.greekherald.com/news/279484338/greece-receives-more-than-8000-archaeological-finds-from-germany",
+     "domain": "greekherald.com",
+     "seen": "20261204T233000Z",
+     "ko": "그리스, 독일로부터 고고학 유물 8천여 점 반환받아",
+     "sum": "그리스가 독일 측으로부터 8천 점이 넘는 고고학 유물을 돌려받았다."
+    },
+    {
+     "title": "Porsche Recalls 14,000 911, Panamera Models Over Unexpected Airbag Deployment",
+     "url": "https://www.roadandtrack.com/news/a74615781/porsche-recall-911-panamera-unexpected-airbag-deployment/",
+     "domain": "roadandtrack.com",
+     "seen": "20261204T231500Z",
+     "ko": "포르쉐, 에어백 오작동 결함으로 1만 4천 대 리콜",
+     "sum": "포르쉐가 에어백 이상 전개 문제로 911과 파나메라 모델 1만 4천 대를 리콜한다."
+    },
+    {
+     "title": "Cyberattacks on German businesses costing over $108 billion, says top official",
+     "url": "https://aa.com.tr/en/europe/cyberattacks-on-german-businesses-costing-over-108-billion-says-top-official/4148334",
+     "domain": "aa.com.tr",
+     "seen": "20261204T230000Z",
+     "ko": "독일 기업 사이버 공격 피해, 연간 1080억 달러 달해",
+     "sum": "독일 기업들이 사이버 공격으로 인해 연간 1080억 달러가 넘는 막대한 피해를 보고 있다."
+    },
+    {
+     "title": "Germany's Manufacturing Investment Crisis",
+     "url": "https://www.nationalreview.com/corner/germany-engineering-a-crisis",
+     "domain": "nationalreview.com",
+     "seen": "20261204T230000Z",
+     "ko": "독일 제조업 투자 위기 직면",
+     "sum": "독일 제조업 분야가 심각한 투자 위기를 겪고 있다."
+    },
+    {
+     "title": "Sabotage Against Critical Infrastructure: Signs of \"Threshold Terrorism\" in Germany",
+     "url": "https://jamestown.org/sabotage-against-critical-infrastructure-signs-of-threshold-terrorism-in-germany/",
+     "domain": "jamestown.org",
+     "seen": "20261204T220000Z",
+     "ko": "독일 핵심 기반시설 사보타주 징후에 테러 우려 확산",
+     "sum": "독일의 주요 기반시설에 대한 파괴 공작이 발생하며 임계점 테러에 대한 우려가 제기되고 있다."
+    },
+    {
+     "title": "Volkswagen wage talks stall as German strike threat looms in January",
+     "url": "https://seekingalpha.com/news/4679699-volkswagen-wage-talks-stall-as-german-strike-threat-looms-in-january",
+     "domain": "seekingalpha.com",
+     "seen": "20261204T211500Z",
+     "ko": "폭스바겐 임금 협상 결렬, 1월 독일 내 파업 위기",
+     "sum": "폭스바겐의 임금 협상이 교착 상태에 빠지며 독일 내에서 1월 파업 위기가 커지고 있다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Berlin_Brandenburger_Tor_Abend.jpg/960px-Berlin_Brandenburger_Tor_Abend.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -84,7 +404,24 @@
    }
   },
   "pl": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "Zamość conference explores Poland's book culture in the digital age",
+     "url": "https://baltic-review.com/zamosc-conference-book-culture-digital-age/",
+     "domain": "baltic-review.com",
+     "seen": "20261204T213000Z",
+     "ko": "폴란드 자모시치서 디지털 시대 도서 문화 학술대회 열려",
+     "sum": "폴란드 자모시치에서 디지털 시대의 도서 문화를 탐구하는 학술대회가 개최되었다."
+    },
+    {
+     "title": "Empty Christmas Eve seat among traditions listed by UNESCO for Poland, Lithuania and Ukraine",
+     "url": "https://wtvbam.com/2026/12/04/empty-christmas-eve-seat-among-traditions-listed-by-unesco-for-poland-lithuania-and-ukraine/",
+     "domain": "wtvbam.com",
+     "seen": "20261204T201500Z",
+     "ko": "폴란드 성탄 전야 빈자리 전통, 유네스코 유산 등재",
+     "sum": "폴란드와 리투아니아, 우크라이나의 성탄 전야 빈자리 식탁 전통이 유네스코 목록에 등재되었다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Aleja_Niepdleglosci_Warsaw_2022_aerial_%28cropped%29.jpg/960px-Aleja_Niepdleglosci_Warsaw_2022_aerial_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -94,7 +431,32 @@
    }
   },
   "it": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "Billionaires in Italy rise from 61 to 75 (+23%) and assets reach 263.5 billion dollars",
+     "url": "https://www.thevermilion.com/billionaires-in-italy-rise-from-61-to-75-23-and-assets-reach-263-5-billion-dollars/article_23554/",
+     "domain": "thevermilion.com",
+     "seen": "20261204T234500Z",
+     "ko": "이탈리아 억만장자 75명으로 급증, 총자산 2635억 달러",
+     "sum": "이탈리아 내 억만장자 수가 75명으로 23퍼센트 증가하며 자산 총액이 2635억 달러에 달했다."
+    },
+    {
+     "title": "A 2,000-year-old engineering marvel from ancient Rome opens to the public after major restoration",
+     "url": "https://www.gjsentinel.com/news/world/a-2-000-year-old-engineering-marvel-from-ancient-rome-opens-to-the-public-after/article_070598a5-5c54-5013-a520-52e8000f028f.html",
+     "domain": "gjsentinel.com",
+     "seen": "20261204T233000Z",
+     "ko": "고대 로마 2천 년 전 공학 걸작, 복원 거쳐 일반 공개",
+     "sum": "대대적인 복원 작업을 마친 고대 로마 시대의 2천 년 된 공학 건축물이 일반에 개방된다."
+    },
+    {
+     "title": "India and Italy explore new avenues of cooperation in education, skill development and research",
+     "url": "http://www.greekherald.com/news/279484330/india-and-italy-explore-new-avenues-of-cooperation-in-education-skill-development-and-research",
+     "domain": "greekherald.com",
+     "seen": "20261204T233000Z",
+     "ko": "이탈리아와 인도, 교육 및 연구 분야 협력 확대 모색",
+     "sum": "인도와 이탈리아 양국이 교육과 기술 개발, 연구 분야의 협력 방안을 논의했다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -104,7 +466,72 @@
    }
   },
   "ru": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "Ukraine Refinery Attacks Leave Russia Facing Record Fuel Bill",
+     "url": "https://www.rigzone.com/news/wire/ukraine_refinery_attacks_leave_russia_facing_record_fuel_bill-04-dec-2026-185246-article/",
+     "domain": "rigzone.com",
+     "seen": "20261205T004500Z",
+     "ko": "우크라이나 정유소 공습에 러시아 역대 최대 연료비 부담",
+     "sum": "우크라이나의 정유소 타격으로 인해 러시아가 사상 최고 수준의 연료 비용에 직면했다."
+    },
+    {
+     "title": "Vietnam, Russia step up education, science, tech cooperation",
+     "url": "https://www.universityworldnews.com/post.php?story=20261204212117872",
+     "domain": "universityworldnews.com",
+     "seen": "20261205T004500Z",
+     "ko": "러시아와 베트남, 교육 및 과학기술 협력 대폭 강화",
+     "sum": "베트남과 러시아 양국이 교육, 과학, 기술 분야의 협력을 확대하기로 했다."
+    },
+    {
+     "title": "Russia Expedites Vessel Registrations as EU Cracks Down on Shadow Fleet",
+     "url": "https://maritime-executive.com/article/russia-expedites-vessel-registrations-as-eu-cracks-down-on-shadow-fleet",
+     "domain": "maritime-executive.com",
+     "seen": "20261205T001500Z",
+     "ko": "러시아, EU 그림자 함대 규제 맞서 선박 등록 신속화",
+     "sum": "유럽연합의 그림자 함대 단속에 대응해 러시아가 선박 등록 절차를 가속화하고 있다."
+    },
+    {
+     "title": "Moscow demands journalist's release from ICE custody. DHS says he shouldn't have been admitted to US",
+     "url": "https://wlec.com/uncategorized/moscow-demands-journalists-release-from-ice-custody-dhs-says-he-shouldnt-have-been-admitted-to-us/",
+     "domain": "wlec.com",
+     "seen": "20261205T001500Z",
+     "ko": "러시아 정부, 미 당국에 구금된 자국 언론인 석방 촉구",
+     "sum": "러시아 모스크바 당국이 미국 이민세관단속국에 구금된 자국 언론인의 석방을 요구했다."
+    },
+    {
+     "title": "PM Shehbaz Sharif and Russian Deputy PM Discuss Economic Cooperation Expansion – News Makers",
+     "url": "https://newsmakers.pk/pm-shehbaz-sharif-and-russian-deputy-pm-discuss-economic-cooperation-expansion-2/",
+     "domain": "newsmakers.pk",
+     "seen": "20261204T233000Z",
+     "ko": "파키스탄 총리, 러시아 부총리와 경제 협력 확대 논의",
+     "sum": "셰바즈 샤리프 파키스탄 총리가 러시아 부총리를 만나 양국 간 경제 협력 확대를 논의했다."
+    },
+    {
+     "title": "Five dead at Russian nuclear arms research facility after ammunition explosion",
+     "url": "https://www.channelnewsasia.com/world/russia-nuclear-facility-explosion-five-dead-6605751",
+     "domain": "channelnewsasia.com",
+     "seen": "20261204T231500Z",
+     "ko": "러시아 사로프 핵무기 연구소 폭발 사고로 5명 사망",
+     "sum": "러시아 사로프에 위치한 핵무기 연구시설에서 탄약 폭발이 발생해 5명이 사망했다."
+    },
+    {
+     "title": "Exclusive: Russia is losing more than 50,000 troops a month in Ukraine, NATO intelligence chief says – WTOP News",
+     "url": "https://wtop.com/jj-green-national-security/2026/12/exclusive-russia-is-losing-more-than-50000-troops-a-month-in-ukraine-nato-intelligence-chief-says/",
+     "domain": "wtop.com",
+     "seen": "20261204T231500Z",
+     "ko": "러시아군 우크라이나서 매달 5만 명 이상 병력 잃어",
+     "sum": "나토 정보당국은 러시아군이 우크라이나 전장에서 매월 5만 명 이상의 병력 손실을 보고 있다고 밝혔다."
+    },
+    {
+     "title": "122 Indians with Russian army, 9 missing: MEA",
+     "url": "https://www.dailyexcelsior.com/122-indians-with-russian-army-9-missing-mea/",
+     "domain": "dailyexcelsior.com",
+     "seen": "20261204T230000Z",
+     "ko": "러시아군 내 인도인 122명 복무, 9명 실종 상태",
+     "sum": "인도 외무부는 러시아군에 복무 중인 자국민이 122명이며 그중 9명이 실종되었다고 밝혔다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Red_Square_in_cold_winter%2C_Moscow%2C_Russia.jpg/960px-Red_Square_in_cold_winter%2C_Moscow%2C_Russia.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -114,7 +541,64 @@
    }
   },
   "il": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "Yashar members may revolt against Gadi Eisenkot over haredi conscription deal",
+     "url": "http://www.jpost.com/israel-news/politics-and-diplomacy/article-917144",
+     "domain": "jpost.com",
+     "seen": "20261205T010000Z",
+     "ko": "야샤르 당원들, 하레디 징집 합의 두고 아이젠코트에 반발 조짐",
+     "sum": "초정통파 유대교도인 하레디의 징집 관련 합의를 두고 야샤르 구성원들이 가디 아이젠코트에게 반발할 가능성이 제기되었다."
+    },
+    {
+     "title": "Otzma Yehudit MK Yitzhak Kreuzer questioned again over alleged assault on police",
+     "url": "http://www.jpost.com/israel-news/crime-in-israel/article-917143",
+     "domain": "jpost.com",
+     "seen": "20261205T010000Z",
+     "ko": "이스라엘 크로이처 의원, 경찰 폭행 혐의로 재조사",
+     "sum": "오츠마 예후디트 소속 이츠하크 크로이처 의원이 경찰을 폭행한 혐의로 다시 조사를 받았다."
+    },
+    {
+     "title": "Eisenkot on cusp of new Israeli government",
+     "url": "https://www.abc.net.au/listen/programs/saturdayextra/israel-government/107463674",
+     "domain": "abc.net.au",
+     "seen": "20261205T003000Z",
+     "ko": "아이젠코트, 새 이스라엘 정부 구성 목전",
+     "sum": "가디 아이젠코트 의원이 이스라엘의 새 정부 구성을 눈앞에 두고 있다."
+    },
+    {
+     "title": "News - Islamic-Era Bowls Bearing \"Magic\" Incantations Unearthed in Israel",
+     "url": "https://archaeology.org/news/2026/12/04/islamic-era-bowls-bearing-magic-incantations-unearthed-in-israel/",
+     "domain": "archaeology.org",
+     "seen": "20261205T003000Z",
+     "ko": "이스라엘서 마법 주문 새겨진 이슬람 시대 그릇 발굴",
+     "sum": "이스라엘에서 마법 주문이 적혀 있는 이슬람 시대의 고대 사발들이 출토되었다."
+    },
+    {
+     "title": "Gaza: Suspected meningitis cases quadruple",
+     "url": "https://www.globalissues.org/news/2026/12/04/44766",
+     "domain": "globalissues.org",
+     "seen": "20261204T231500Z",
+     "ko": "가자지구서 뇌수막염 의심 환자 4배 급증",
+     "sum": "가자지구 내에서 뇌수막염으로 의심되는 환자 수가 4배로 늘어났다."
+    },
+    {
+     "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+     "url": "https://www.globalissues.org/news/2026/12/04/44763",
+     "domain": "globalissues.org",
+     "seen": "20261204T231500Z",
+     "ko": "유엔, 침수 피해 가자지구에 구호품 전달 장벽 철폐 촉구",
+     "sum": "홍수가 덮친 가자지구 상황 속에서 유엔이 구호 물자 지원을 가로막는 장벽을 없앨 것을 촉구했다."
+    },
+    {
+     "title": "Eisenkot rejects Netanyahu's last-minute unity offer-Xinhua",
+     "url": "https://english.news.cn/20261205/400b871205bc46d5bb4d7dedb3f52b61/c.html",
+     "domain": "english.news.cn",
+     "seen": "20261204T224500Z",
+     "ko": "아이젠코트, 네타냐후 총리의 막판 통합정부 제안 거부",
+     "sum": "가디 아이젠코트 의원이 베냐민 네타냐후 총리가 막판에 건넨 통합정부 구성 제안을 거절했다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jerusalem_infobox_image.JPG/960px-Jerusalem_infobox_image.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -124,7 +608,56 @@
    }
   },
   "ir": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "IRGC says 3 tankers hit mines in Hormuz, 2 more left area",
+     "url": "https://www.surinametimes.com/artikel/irgc-says-3-tankers-hit-mines-in-hormuz-2-more-left-area",
+     "domain": "surinametimes.com",
+     "seen": "20261205T010000Z",
+     "ko": "이란 혁명수비대 \"호르무즈서 유조선 3척 기뢰 접촉\"",
+     "sum": "이란 혁명수비대는 호르무즈 해협에서 유조선 3척이 기뢰에 부딪혔으며 다른 2척은 해당 해역을 벗어났다고 밝혔다."
+    },
+    {
+     "title": "US F-16 fighter jet goes down near Strait of Hormuz; pilot rescued",
+     "url": "https://krcgtv.com/news/nation-world/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz-pilot-rescued-iran-war-conflict-crude-oil-gas-gasoline-fuel-nuclear-weapon-president-donald-trump-pete-hegseth-department-of-war-politics",
+     "domain": "krcgtv.com",
+     "seen": "20261205T004500Z",
+     "ko": "미군 F-16 전투기 호르무즈 해협 인근 추락, 조종사 무사 구조",
+     "sum": "미군의 F-16 전투기가 호르무즈 해협 근처에 추락했으나 조종사는 구조되었다."
+    },
+    {
+     "title": "The women who protest Iran's regime are facing a harsh crackdown",
+     "url": "https://www.wcpo.com/world/middle-east/the-women-who-protest-irans-regime-are-facing-a-harsh-crackdown",
+     "domain": "wcpo.com",
+     "seen": "20261204T233000Z",
+     "ko": "이란 정권 반대 시위 참여 여성들, 가혹한 탄압 직면",
+     "sum": "이란 정권에 맞서 시위를 벌인 여성들이 강력하고 가혹한 탄압을 겪고 있다."
+    },
+    {
+     "title": "Iran's Revolutionary Guard says oil tanker explodes east of Strait of Hormuz",
+     "url": "https://aa.com.tr/en/us-israel-iran-war/iran-s-revolutionary-guard-says-oil-tanker-explodes-east-of-strait-of-hormuz/4148437",
+     "domain": "aa.com.tr",
+     "seen": "20261204T230000Z",
+     "ko": "이란 혁명수비대 \"호르무즈 해협 동쪽서 유조선 폭발\"",
+     "sum": "이란 혁명수비대가 호르무즈 해협 동쪽 해상에서 유조선 한 척이 폭발했다고 밝혔다."
+    },
+    {
+     "title": "Scholars Sign Appeal in Defense of Iranian Economist, Mohammad Maljoo",
+     "url": "https://newpol.org/scholars-sign-appeal-in-defense-of-iranian-economist-mohammad-maljoo/",
+     "domain": "newpol.org",
+     "seen": "20261204T223000Z",
+     "ko": "학자들, 이란 경제학자 모하마드 말주 구명 탄원서 서명",
+     "sum": "이란 경제학자인 모하마드 말주를 보호하고 지지하기 위해 학자들이 서명 운동에 나섰다."
+    },
+    {
+     "title": "U.S. forces destroy 2nd Iranian sea drone suspected of laying mines in Hormuz Strait",
+     "url": "http://www.bignewsnetwork.com/news/279484397/us-forces-destroy-2nd-iranian-sea-drone-suspected-of-laying-mines-in-hormuz-strait",
+     "domain": "bignewsnetwork.com",
+     "seen": "20261204T220000Z",
+     "ko": "미군, 호르무즈 해협서 기뢰 살포 의심 이란 무인정 격파",
+     "sum": "미군이 호르무즈 해협에서 기뢰를 매설한 것으로 의심되는 이란의 두 번째 해상 무인정을 파괴했다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Esfahan_Logo.jpg/960px-Esfahan_Logo.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -134,7 +667,72 @@
    }
   },
   "us": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+     "url": "https://www.ypradio.org/npr-news/2026-12-04/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
+     "domain": "ypradio.org",
+     "seen": "20261205T010000Z",
+     "ko": "미 연방대법원, '포트후드 총기난사범' 니달 하산 사형 확정",
+     "sum": "미국 연방대법원이 포트후드 군사기지 총기 난사범 니달 하산에 대한 사형 선고를 유지했다."
+    },
+    {
+     "title": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified info",
+     "url": "https://www.wdio.com/top-stories/ex-trump-national-security-adviser-bolton-gets-6-months-in-prison-for-mishandling-classified-info/",
+     "domain": "wdio.com",
+     "seen": "20261205T010000Z",
+     "ko": "볼턴 전 백악관 국가안보보좌관, 기밀 취급 위반으로 징역 6개월",
+     "sum": "트럼프 전 대통령의 국가안보보좌관이었던 존 볼턴이 기밀 정보 취급 부주의 혐의로 징역 6개월을 선고받았다."
+    },
+    {
+     "title": "Arab News | Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+     "url": "https://www.arabnews.com/world/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-3015291",
+     "domain": "arabnews.com",
+     "seen": "20261205T010000Z",
+     "ko": "구글과 모질라, NSA 경고 후 구형 암호화 표준 퇴출 추진",
+     "sum": "구글과 모질라가 미국 국가안보국(NSA)의 경고에 따라 널리 쓰이던 암호화 표준 사용을 중단하기로 했다."
+    },
+    {
+     "title": "Respiratory illnesses are rising in the US. See where",
+     "url": "https://www.wyff4.com/article/flu-covid-cases-rising/74601830",
+     "domain": "wyff4.com",
+     "seen": "20261205T010000Z",
+     "ko": "미국 전역서 호흡기 질환 확산세 증가",
+     "sum": "미국 전역에서 호흡기 질환 감염 환자가 점차 늘어나고 있다."
+    },
+    {
+     "title": "ICE agent shoots man in Texas, leaving him hospitalized",
+     "url": "https://whbl.com/2026/12/04/ice-agent-shoots-man-in-texas-leaving-him-hospitalized/",
+     "domain": "whbl.com",
+     "seen": "20261205T010000Z",
+     "ko": "미 텍사스서 연방 이민세관단속국 요원 총격에 남성 중상",
+     "sum": "텍사스에서 미국 이민세관단속국 요원이 남성을 총으로 쏴 피해자가 병원에 입원했다."
+    },
+    {
+     "title": "Brooklyn chef dies after brutal subway attack",
+     "url": "https://www.4029tv.com/article/brooklyn-chef-dies-brutal-subway-attack/74617255",
+     "domain": "4029tv.com",
+     "seen": "20261205T010000Z",
+     "ko": "뉴욕 지하철서 무차별 폭행당한 브루클린 요리사 사망",
+     "sum": "미국 뉴욕 지하철에서 잔혹하게 폭행을 당했던 브루클린 출신 요리사가 숨졌다."
+    },
+    {
+     "title": "Zillow predicts 2027 will be slowest year for home sales since 2011",
+     "url": "https://abc6onyourside.com/news/nation-world/zillow-predicts-2027-will-be-slowest-year-for-home-sales-since-2011",
+     "domain": "abc6onyourside.com",
+     "seen": "20261205T010000Z",
+     "ko": "질로우 \"2027년 미국 주택 매매, 2011년 이후 최저치 전망\"",
+     "sum": "부동산 플랫폼 질로우가 오는 2027년 미국 주택 거래량이 2011년 이후 가장 적을 것이라고 내다봤다."
+    },
+    {
+     "title": "Michigan School Bus Driver Charged After Drunk Driving Crash",
+     "url": "https://bigdog959.iheart.com/content/2026-12-04-michigan-school-bus-driver-charged-after-drunk-driving-crash/",
+     "domain": "iheart.com",
+     "seen": "20261205T010000Z",
+     "ko": "미시간서 음주운전 사고 낸 스쿨버스 기사 기소",
+     "sum": "미국 미시간주에서 술을 마신 채 스쿨버스를 몰다 충돌 사고를 낸 운전사가 기소됐다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Lady_Liberty_under_a_blue_sky_%28cropped%29.jpg/960px-Lady_Liberty_under_a_blue_sky_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -144,7 +742,24 @@
    }
   },
   "uy": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "Milei breaks the gavel as he takes over Mercosur presidency: \"I loved it!\" — MercoPress",
+     "url": "https://en.mercopress.com/2026/12/04/milei-breaks-the-gavel-as-he-takes-over-mercosur-presidency-i-loved-it",
+     "domain": "mercopress.com",
+     "seen": "20261205T003000Z",
+     "ko": "밀레이 아르헨티나 대통령, 메르코수르 의장직 넘겨받으며 의사봉 파손",
+     "sum": "하비에르 밀레이 아르헨티나 대통령이 메르코수르 의장직을 넘겨받는 과정에서 의사봉을 깨뜨렸다."
+    },
+    {
+     "title": "Revolutionary Road Trial in Uruguay: Rice-Husk Ash and Lime Eliminate Rutting and Improve Grip |",
+     "url": "https://timesofindia.indiatimes.com/science/a-2016-study-of-two-uruguay-road-trials-using-rice-husk-ash-and-lime-found-that-after-1-year-both-had-zero-rutting-less-dust-and-better-wet-road-grip/articleshow/136404871.cms",
+     "domain": "indiatimes.com",
+     "seen": "20261204T200000Z",
+     "ko": "우루과이, 왕겨 재와 석회 활용한 친환경 도로 포장 시험 성공",
+     "sum": "우루과이에서 쌀겨 재와 석회를 활용해 도로 파임 현상을 없애고 접지력을 높이는 혁신적인 도로 포장 시험을 진행했다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Avda._Libertador%2C_Montevideo.jpg/960px-Avda._Libertador%2C_Montevideo.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -154,7 +769,64 @@
    }
   },
   "au": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "Drones Help Eradicate Mice From Australian Island in World First",
+     "url": "https://www.miragenews.com/drones-help-eradicate-mice-from-australian-1789076/",
+     "domain": "miragenews.com",
+     "seen": "20261205T010000Z",
+     "ko": "세계 최초로 드론 이용해 호주 섬에서 쥐 박멸 성공",
+     "sum": "호주의 한 섬에서 세계 최초로 드론을 활용해 쥐를 완전히 박멸하는 데 성공했다."
+    },
+    {
+     "title": "Vinnies Christmas Appeal launches as financial stress rises | Namoi Valley Independent",
+     "url": "https://www.nvi.com.au/story/9401509/vinnies-christmas-appeal-launches-as-financial-stress-rises/",
+     "domain": "nvi.com.au",
+     "seen": "20261205T010000Z",
+     "ko": "경제난 심화 속 호주 자선단체 크리스마스 모금 개시",
+     "sum": "가계의 재정적 어려움이 커지는 가운데 세인트 빈센트 드 폴이 성탄절 모금 행사를 시작했다."
+    },
+    {
+     "title": "Australia's rich and rare wildlife in the crosshairs",
+     "url": "https://www.nvi.com.au/story/9403654/australias-rich-and-rare-wildlife-in-the-crosshairs/",
+     "domain": "nvi.com.au",
+     "seen": "20261205T010000Z",
+     "ko": "호주의 희귀 야생동물들 생존 위협 직면",
+     "sum": "호주의 풍부하고 희귀한 야생동물들이 심각한 위협에 놓여 있다."
+    },
+    {
+     "title": "'No solution in silence': LGBTQI memorial unveiled",
+     "url": "https://www.manningrivertimes.com.au/story/9403657/no-solution-in-silence-lgbtqi-memorial-unveiled/",
+     "domain": "manningrivertimes.com.au",
+     "seen": "20261205T010000Z",
+     "ko": "호주서 침묵엔 답 없다며 성소수자 추모비 제막",
+     "sum": "호주에서 침묵에는 해결책이 없다는 메시지와 함께 성소수자 추모비가 공개되었다."
+    },
+    {
+     "title": "Terror at Bondi: the memories of those who were there",
+     "url": "https://www.naroomanewsonline.com.au/story/9403651/terror-at-bondi-the-memories-of-those-who-were-there/",
+     "domain": "naroomanewsonline.com.au",
+     "seen": "20261205T004500Z",
+     "ko": "호주 본다이 참극 현장 있었던 이들의 기억",
+     "sum": "본다이에서 발생한 공포의 순간을 현장에 있었던 사람들이 회상했다."
+    },
+    {
+     "title": "Property Buzz: The $40bn question – who really pays for Australia's trust crackdown?",
+     "url": "https://www.realestatebusiness.com.au/industry/32814-property-buzz-the-40bn-question-who-really-pays-for-australia-s-trust-crackdown",
+     "domain": "realestatebusiness.com.au",
+     "seen": "20261205T004500Z",
+     "ko": "호주 신탁 단속 논란 400억 달러 대가 누가 치르나",
+     "sum": "호주 정부의 신탁 단속에 따른 400억 달러 규모의 부담을 누가 질 것인지 논란이 일고 있다."
+    },
+    {
+     "title": "Pregnant woman and unborn baby killed in crash | ABC News Top Stories",
+     "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/latest-news-just-in-pregnant-woman-unborn-child-killed-cras/107465434",
+     "domain": "abc.net.au",
+     "seen": "20261205T003000Z",
+     "ko": "호주서 교통사고로 임산부와 태아 숨져 운전자 추적",
+     "sum": "임산부와 태아가 사망한 교통사고가 발생해 당국이 운전자를 추적하고 있다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Sydney_Opera_House_from_Circular_Quay%2C_2023%2C_10.jpg/960px-Sydney_Opera_House_from_Circular_Quay%2C_2023%2C_10.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -164,7 +836,72 @@
    }
   },
   "nz": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "New variant puts NZ on course for 10th wave of Covid-19",
+     "url": "https://www.rnz.co.nz/news/health/3027233/new-variant-puts-nz-on-course-for-10th-wave-of-covid-19",
+     "domain": "rnz.co.nz",
+     "seen": "20261205T000000Z",
+     "ko": "신종 변이 출현에 뉴질랜드 코로나19 10차 유행 진입 우려",
+     "sum": "새로운 변이 바이러스의 영향으로 뉴질랜드가 10번째 코로나19 유행에 접어들 가능성이 커졌다."
+    },
+    {
+     "title": "Multiple slips close Makarora highway, warnings across South",
+     "url": "https://www.odt.co.nz/otago/slips-close-milford-road-b0c6kitd",
+     "domain": "odt.co.nz",
+     "seen": "20261204T234500Z",
+     "ko": "잇단 산사태로 뉴질랜드 남섬 마카로라 고속도로 통제",
+     "sum": "남섬 일대에 잇따라 발생한 산사태로 마카로라와 하스트를 잇는 6번 고속도로가 폐쇄되었다."
+    },
+    {
+     "title": "More media companies hit by cyber security breaches",
+     "url": "https://www.odt.co.nz/business/more-media-companies-hit-by-cyber-security-breaches-p25kihhq",
+     "domain": "odt.co.nz",
+     "seen": "20261204T234500Z",
+     "ko": "뉴질랜드 미디어 기업들 잇따라 사이버 공격 피해",
+     "sum": "뉴질랜드의 주요 미디어 기업들이 연속으로 사이버 보안 침해를 당했다."
+    },
+    {
+     "title": "MetService steps up weather alerts and warns of more to come",
+     "url": "https://www.rnz.co.nz/news/weather/3026772/metservice-steps-up-weather-alerts-and-warns-of-more-to-come",
+     "domain": "rnz.co.nz",
+     "seen": "20261204T231500Z",
+     "ko": "뉴질랜드 기상청 날씨 경보 격상 추가 악천후 경고",
+     "sum": "뉴질랜드 기상청이 날씨 경보를 강화하며 추가적인 악천후가 이어질 것이라고 경고했다."
+    },
+    {
+     "title": "New Zealand government deficit comes in $1.1 billion smaller than forecast as company tax jumps a third, but debt keeps rising",
+     "url": "https://newswire.co.nz/2026/12/new-zealand-government-deficit-smaller-than-forecast-company-tax-debt-october-2026/",
+     "domain": "newswire.co.nz",
+     "seen": "20261204T230000Z",
+     "ko": "뉴질랜드 정부 재정적자 예상치보다 11억 달러 감소",
+     "sum": "법인세 수입이 대폭 증가하면서 뉴질랜드 정부의 재정적자가 전망치보다 11억 달러 적게 나타났다."
+    },
+    {
+     "title": "David Jones NZ to close Newmarket store, 104 jobs lost",
+     "url": "https://newswire.co.nz/2026/12/david-jones-new-zealand-liquidation-newmarket-store-closing-104-jobs/",
+     "domain": "newswire.co.nz",
+     "seen": "20261204T230000Z",
+     "ko": "데이비드 존스 뉴마켓 매장 폐쇄로 104명 일자리 잃어",
+     "sum": "유통업체 데이비드 존스가 뉴질랜드 뉴마켓 매장을 닫으면서 직원 104명이 일자리를 잃게 되었다."
+    },
+    {
+     "title": "KiwiRail seeks 42 per cent rise in Wellington rail track charges, with no promise of better train services",
+     "url": "https://newswire.co.nz/2026/12/kiwirail-wellington-rail-track-access-charge-42-per-cent-rise/",
+     "domain": "newswire.co.nz",
+     "seen": "20261204T230000Z",
+     "ko": "키위레일 웰링턴 철도 선로 이용료 42% 인상 요구",
+     "sum": "키위레일이 서비스 개선 약속 없이 웰링턴 철도 선로 이용 요금을 42% 인상하려 하고 있다."
+    },
+    {
+     "title": "Family Court rejects 'grave risk' defence, orders child be returned to Australia",
+     "url": "https://www.nzherald.co.nz/nz/family-court-rejects-grave-risk-defence-orders-child-be-returned-to-australia/AYMCSGPOQ5AOLGNAUZS7FPKBT4/",
+     "domain": "nzherald.co.nz",
+     "seen": "20261204T221500Z",
+     "ko": "뉴질랜드 법원 위험 주장 기각하고 아동 호주 송환 명령",
+     "sum": "뉴질랜드 가정법원이 중대한 위험이 있다는 주장을 기각하고 해당 아동을 호주로 돌려보내라고 판결했다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Milford_Sound_%28New_Zealand%29.JPG/960px-Milford_Sound_%28New_Zealand%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -175,22 +912,22 @@
   }
  },
  "briefing": {
-  "updated": "2026-11-27T04:33:09.488Z",
+  "updated": "2026-12-05T01:03:50.287Z",
   "items": [
    {
-    "cid": "pl",
-    "url": "https://kenya-today.com/report-poland-moves-ahead-with-50-bn-nuclear-plant-procurement-signs-new-loi-34116/",
-    "text": "폴란드가 500억 달러 규모의 원전 도입 협약을 체결했다."
-   },
-   {
     "cid": "tw",
-    "url": "https://www.digitimes.com/news/a20261126PD211/taiwan-automation-cybersecurity-government.html",
-    "text": "해커 조직이 대만 반도체 공급망과 어업 및 식품 산업을 집중 공격했다."
+    "url": "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes/",
+    "text": "대만 TSMC가 공정을 개편해 1나노 칩 개발 기간을 22개월로 줄였다."
    },
    {
     "cid": "de",
-    "url": "https://bworldonline.com/bloomberg/2026/11/27/797239/sap-weighs-cutting-at-least-10000-positions-in-ai-restructuring/",
-    "text": "독일 SAP가 AI 구조조정으로 일자리 최소 1만 개 감축을 검토한다."
+    "url": "https://www.amren.com/news/2026/12/germany-eyes-dramatic-reversal-of-merkels-open-door-migration-policy-amid-crime-and-security-concerns/",
+    "text": "독일이 치안 우려로 메르켈식 난민 정책의 대전환을 검토하고 있다."
+   },
+   {
+    "cid": "cn",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/05/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports",
+    "text": "앤스로픽과 오픈AI가 중국 정부 연계 해커 공격에 취약한 것으로 나타났다."
    }
   ]
  }
