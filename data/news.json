@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T21:18:53.600Z",
+ "updated": "2026-12-10T10:35:18.827Z",
  "source": "The GDELT Project",
- "ai": "gemini",
+ "ai": "gemini-failed",
  "countries": {
   "jp": {
    "articles": [
@@ -1248,7 +1248,7 @@
   }
  },
  "briefing": {
-  "updated": "2026-12-09T21:19:35.880Z",
+  "updated": "2026-12-10T10:36:10.894Z",
   "items": [
    {
     "cid": "us",
@@ -1258,12 +1258,12 @@
    {
     "cid": "ir",
     "url": "https://en.apa.az/asia/two-oil-tankers-catch-fire-following-explosions-in-strait-of-hormuz-541252",
-    "text": "호르무즈 해협에서 폭발이 일어난 뒤 유조선 두 척에서 화재가 발생했다."
+    "text": "호르무즈 해협에서 폭발이 일어난 뒤 유조선 2척에 불이 났다."
    },
    {
     "cid": "fr",
     "url": "https://www.mining.com/france-plans-eight-more-nuclear-reactors/",
-    "text": "프랑스가 신규 원자력 발전소 여덟 기를 추가로 건설할 계획을 세웠다."
+    "text": "프랑스가 신규 원자력 발전소 8기를 추가로 건설할 계획이다."
    }
   ]
  }
