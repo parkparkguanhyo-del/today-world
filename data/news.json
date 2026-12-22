@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:07:59.052Z",
+ "updated": "2026-12-22T06:58:05.245Z",
  "source": "The GDELT Project",
  "ai": "gemini",
  "countries": {
@@ -359,14 +359,6 @@
      "seen": "20261220T223000Z",
      "ko": "안와르 말레이시아 총리, 험난했던 한 해 정치 일정 마무리",
      "sum": "안와르 말레이시아 총리가 치열했던 정치적 한 해를 보내고 필요한 휴식을 맞이했다."
-    },
-    {
-     "title": "Banking system remains sound, says Bank Negara",
-     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/banking-system-remains-sound-says-bank-negara",
-     "domain": "freemalaysiatoday.com",
-     "seen": "20261220T174500Z",
-     "ko": "말레이시아 중앙은행, 은행 시스템 건전성 양호 평가",
-     "sum": "말레이시아 중앙은행은 자국 은행 시스템이 여전히 건전하다고 밝혔다."
     }
    ],
    "photo": {
@@ -707,22 +699,6 @@
      "seen": "20261221T054500Z",
      "ko": "폴란드 폴코비체 인근서 규모 2.7 지진 발생",
      "sum": "폴란드 폴코비체 인근 지역에서 규모 2.7의 지진이 발생했다."
-    },
-    {
-     "title": "Rare first edition of Copernicus's groundbreaking 1543 book that argued Earth revolves around the Sun recovered nearly 30 years after being stolen",
-     "url": "https://economictimes.indiatimes.com/world/us/rare-first-edition-of-copernicuss-groundbreaking-1543-book-that-argued-earth-revolves-around-the-sun-recovered-nearly-30-years-after-being-stolen/articleshow/136899362.cms",
-     "domain": "indiatimes.com",
-     "seen": "20261220T161500Z",
-     "ko": "도난당했던 코페르니쿠스 지동설 초판본 30년 만에 회수",
-     "sum": "지구가 태양 주위를 돈다고 주장한 코페르니쿠스의 1543년 희귀 초판본이 도난된 지 약 30년 만에 회수됐다."
-    },
-    {
-     "title": "Poland reopens embassy in Damascus, pledges support for Syria's reforms",
-     "url": "https://sana.sy/en/politics/2370129/",
-     "domain": "sana.sy",
-     "seen": "20261220T131500Z",
-     "ko": "폴란드, 시리아 대사관 재개관하며 개혁 지원 약속",
-     "sum": "폴란드가 다마스쿠스 주재 대사관 업무를 재개하고 시리아 정부의 개혁 지원을 약속했다."
     }
    ],
    "photo": {
@@ -1100,6 +1076,70 @@
   "us": {
    "articles": [
     {
+     "title": "SpaceX lands Starship booster during test flight, aims for 1st double catch",
+     "url": "https://www.business-standard.com/world-news/spacex-lands-starship-booster-during-test-flight-aims-for-1st-double-catch-126122200201_1.html",
+     "domain": "business-standard.com",
+     "seen": "20261222T063000Z",
+     "ko": "스페이스X, 시험비행서 스타십 부스터 착륙 성공",
+     "sum": "스페이스X가 시험비행 도중 스타십 부스터를 착륙시키는 데 성공했다."
+    },
+    {
+     "title": "DUDE: Dem Senator introduces bill to 'reform' the Supreme Court",
+     "url": "https://therightscoop.com/dude-dem-senator-introduces-bill-to-reform-the-supreme-court/",
+     "domain": "therightscoop.com",
+     "seen": "20261222T063000Z",
+     "ko": "미 민주당 상원의원, 연방대법원 개혁 법안 발의",
+     "sum": "미국 민주당 상원의원이 연방대법원을 개혁하기 위한 법안을 발의했다."
+    },
+    {
+     "title": "Kaiser nurses strike over AI as state logs 485 flu deaths",
+     "url": "https://www.inquisitr.com/kaiser-permanente-nurses-strike-ai/",
+     "domain": "inquisitr.com",
+     "seen": "20261222T063000Z",
+     "ko": "미 카이저 간호사들, AI 도입 반대 파업 돌입",
+     "sum": "카이저 간호사들이 인공지능 도입에 반대하며 파업에 나섰다."
+    },
+    {
+     "title": "Arab News | Red Cross says it will meet with White House following report its headquarters will be sold",
+     "url": "https://www.arabnews.com/world/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold-3017357",
+     "domain": "arabnews.com",
+     "seen": "20261222T063000Z",
+     "ko": "미 적십자사, 본부 매각 보도 뒤 백악관과 면담 예정",
+     "sum": "적십자사는 본부 매각 보도가 나온 뒤 백악관 측과 면담할 예정이라고 밝혔다."
+    },
+    {
+     "title": "Trump administration touts surge of investment in Trump accounts",
+     "url": "https://www.kpax.com/life/money/trump-administration-touts-surge-of-investment-in-trump-accounts",
+     "domain": "kpax.com",
+     "seen": "20261222T063000Z",
+     "ko": "트럼프 행정부, 트럼프 계좌 투자 급증 홍보",
+     "sum": "트럼프 행정부가 트럼프 계좌에 대한 투자가 급증했다고 발표했다."
+    },
+    {
+     "title": "Judge orders release of woman arrested by ICE at Sea-Tac airport",
+     "url": "https://www.kuow.org/immigration/2026-12-21/judge-orders-release-of-woman-arrested-by-ice-at-sea-tac-airport",
+     "domain": "kuow.org",
+     "seen": "20261222T063000Z",
+     "ko": "미 법원, 시택공항서 ICE에 체포된 여성 석방 명령",
+     "sum": "미국 연방 판사가 시택공항에서 이민세관단속국에 체포된 여성을 석방하라고 명령했다."
+    },
+    {
+     "title": "Holiday travelers warned to prepare for winter weather",
+     "url": "https://www.mankatofreepress.com/news/local_news/holiday-travelers-warned-to-prepare-for-winter-weather/article_cb3cafeb-5246-4c84-88f8-e2ce47ac2d3b.html",
+     "domain": "mankatofreepress.com",
+     "seen": "20261222T063000Z",
+     "ko": "미국, 연휴 여행객 대상 겨울철 악천후 대비 경고",
+     "sum": "연휴 기간 이동하는 여행객들에게 겨울철 악천후에 대비하라는 경고가 내려졌다."
+    },
+    {
+     "title": "Hotel Taxes Rise Jan. 1: Oregon, Tulsa and Some Other U.S. Stays Will Cost More a Night",
+     "url": "https://www.travelerstoday.com/articles/61654/20261221/hotel-taxes-rise-jan-1-oregon-tulsa-some-other-us-stays-will-cost-more-night.htm",
+     "domain": "travelerstoday.com",
+     "seen": "20261222T063000Z",
+     "ko": "미 오리건 등 일부 지역 호텔세 1월 1일 인상",
+     "sum": "오리건과 털사 등 미국 일부 지역의 호텔세가 1월 1일부터 인상된다."
+    },
+    {
      "title": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands",
      "url": "https://coast931.com/news/030030-heavy-pacific-northwest-snow-snarls-christmas-travel-and-knocks-out-power-for-hundreds-of-thousands/",
      "domain": "coast931.com",
@@ -1114,70 +1154,6 @@
      "seen": "20261221T230000Z",
      "ko": "미국 대형 금융사 캐피털원, 카스닷컴 인수 발표",
      "sum": "미국 금융사 캐피털원이 미국인들의 차량 대출 증가 속에 자동차 거래 플랫폼인 카스닷컴을 인수하기로 했다."
-    },
-    {
-     "title": "Coinbase CEO Calls Most Crypto Tokens 'Noise and Speculation'",
-     "url": "https://gizmodo.com/coinbase-ceo-says-most-tokens-were-noise-and-speculation-after-operating-a-crypto-casino-for-a-decade-2000854784",
-     "domain": "gizmodo.com",
-     "seen": "20261221T230000Z",
-     "ko": "코인베이스 CEO \"대부분의 가상화폐 토큰은 소음과 투기\"",
-     "sum": "미국 가상화폐 거래소 코인베이스의 최고경영자가 대다수의 가상화폐 토큰은 소음이자 투기에 불과하다고 말했다."
-    },
-    {
-     "title": "Oklahoma becomes first state to sue DOJ over Epstein after veto override",
-     "url": "https://www.fox10phoenix.com/news/oklahoma-sues-doj-epstein-veto-override",
-     "domain": "fox10phoenix.com",
-     "seen": "20261221T230000Z",
-     "ko": "오클라호마주, 엡스타인 문제로 미 법무부에 첫 소송",
-     "sum": "오클라호마주가 거부권 무효화 이후 엡스타인 사건과 관련해 미국 법무부를 상대로 첫 소송을 제기했다."
-    },
-    {
-     "title": "Alex Bruesewitz Joins White House As Communications Adviser",
-     "url": "https://600wrec.iheart.com/content/2026-12-21-alex-bruesewitz-joins-white-house-as-communications-adviser/",
-     "domain": "iheart.com",
-     "seen": "20261221T230000Z",
-     "ko": "알렉스 브루세위츠, 백악관 공보 보좌관으로 합류",
-     "sum": "알렉스 브루세위츠가 미국 백악관의 공보 보좌관 직책에 공식 합류했다."
-    },
-    {
-     "title": "Frankie Valli cause of death confirmed",
-     "url": "https://wcyb.com/news/entertainment/frankie-valli-cause-of-death-confirmed",
-     "domain": "wcyb.com",
-     "seen": "20261221T230000Z",
-     "ko": "미국 유명 가수 프랭키 밸리 사망 원인 공식 확인",
-     "sum": "미국의 유명 팝 가수 프랭키 밸리의 사망 원인이 공식적으로 확인되었다."
-    },
-    {
-     "title": "Milder temps ease heating oil demand amid higher prices",
-     "url": "https://www.wcax.com/2026/12/21/milder-temps-ease-heating-oil-demand-amid-higher-prices/",
-     "domain": "wcax.com",
-     "seen": "20261221T230000Z",
-     "ko": "미국 온화한 겨울 날씨에 난방유 수요 완화",
-     "sum": "기온이 온화해지면서 가격 상승세를 보이던 난방유의 수요가 다소 줄어들었다."
-    },
-    {
-     "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
-     "url": "https://www.oskaloosa.com/news/national_news/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/article_21388bab-8c6e-5ad2-833c-620200e218a5.html",
-     "domain": "oskaloosa.com",
-     "seen": "20261220T234500Z",
-     "ko": "스페이스X 초대형 우주선 스타십, 연료 누출로 발사 중단",
-     "sum": "스페이스X의 초대형 우주선 스타십이 연료 누출로 인해 발사 카운트다운을 중단했다."
-    },
-    {
-     "title": "Democrats Are Already Laying the Groundwork to Dismantle Trumpâ€™s Deportation Program – RedState",
-     "url": "https://redstate.com/kyle-becker/2026/12/20/democrats-are-already-laying-the-groundwork-to-dismantle-trumps-deportation-program-n2210679",
-     "domain": "redstate.com",
-     "seen": "20261220T234500Z",
-     "ko": "미 민주당, 트럼프 대규모 추방 프로그램 무력화 작업 착수",
-     "sum": "미국 민주당이 트럼프의 불법 이민자 추방 프로그램을 무력화하기 위한 사전 작업에 착수했다."
-    },
-    {
-     "title": "Senate unanimously bans senators from sexual relationships with staff",
-     "url": "https://wset.com/news/nation-world/senate-unanimously-bans-senators-from-sexual-relationships-with-staff",
-     "domain": "wset.com",
-     "seen": "20261220T234500Z",
-     "ko": "미 상원, 상원의원과 보좌진 간 성적 관계 전원일치로 금지",
-     "sum": "미국 상원이 소속 의원과 보좌진 사이의 성적 관계를 금지하는 안건을 전원일치로 통과시켰다."
     }
    ],
    "photo": {
@@ -1189,7 +1165,16 @@
    }
   },
   "uy": {
-   "articles": [],
+   "articles": [
+    {
+     "title": "Uruguay Retire-at-60 Bill Faces Cost Debate",
+     "url": "https://www.riotimesonline.com/uruguay-retire-at-60-bill-faces-cost-debate/",
+     "domain": "riotimesonline.com",
+     "seen": "20261222T063000Z",
+     "ko": "우루과이, 60세 정년 법안 두고 재정 부담 논란",
+     "sum": "우루과이에서 60세 은퇴 법안을 둘러싸고 비용에 관한 논쟁이 벌어지고 있다."
+    }
+   ],
    "photo": {
     "v": 2,
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Avda._Libertador%2C_Montevideo.jpg/960px-Avda._Libertador%2C_Montevideo.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
